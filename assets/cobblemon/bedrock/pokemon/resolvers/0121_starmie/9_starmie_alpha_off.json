@@ -1,0 +1,7 @@
+{
+  "species": "cobblemon:starmie",
+  "order": 9,
+  "variations": [
+    {"aspects": ["alpha_eyes"], "layers": []}
+  ]
+}

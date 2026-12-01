@@ -1,0 +1,7 @@
+{
+  "species": "cobblemon:armaldo",
+  "order": 9,
+  "variations": [
+    {"aspects": ["alpha_eyes"], "layers": []}
+  ]
+}
