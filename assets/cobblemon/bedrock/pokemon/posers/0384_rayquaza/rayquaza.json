@@ -1,0 +1,132 @@
+{
+    "portraitScale": 1.11,
+    "portraitTranslation": [
+        -1.66,
+        4.48,
+        0
+    ],
+    "profileScale": 0.25,
+    "profileTranslation": [
+        0,
+        1.5,
+        -10
+    ],
+    "rootBone": "rayquaza",
+    "animations": {
+        "cry": "q.bedrock_stateful('rayquaza', 'cry')",
+        "recoil": "q.bedrock_stateful('rayquaza', 'recoil')",
+        "physical": "q.bedrock_primary('rayquaza', 'physical', q.curve('symmetrical_wide'))",
+        "special": "q.bedrock_primary('rayquaza', 'special', q.curve('symmetrical_wide'))",
+        "status": "q.bedrock_primary('rayquaza', 'status', q.curve('symmetrical_wide'))"
+    },
+    "poses": {
+        "standing": {
+            "poseTypes": [
+                "STAND",
+                "FLOAT",
+                "HOVER",
+                "PORTRAIT",
+                "PROFILE",
+                "NONE"
+            ],
+            "isBattle": false,
+            "animations": [
+                "q.look('neck', 0, 0.05, 5, -5, 5, -5)",
+                "q.look('neck2', 0.15, 0.15, 5, -5, 10, -10)",
+                "q.look('neck3', 0.25, 0.30, 15, -15, 20, -20)",
+                "q.look('neck4', 0.60, 0.35, 25, -20, 35, -35)",
+                "q.look('head_ai', 0.25, 0.90, 25, -20, 45, -45)",
+                "q.bedrock('rayquaza', 'air_idle')"
+            ],
+            "quirks": [
+                "q.bedrock_quirk('rayquaza', 'blink')"
+            ]
+        },
+        "battle-standing": {
+            "poseTypes": [
+                "STAND",
+                "FLOAT",
+                "HOVER",
+                "FLY"
+            ],
+            "isBattle": true,
+            "animations": [
+                "q.look('neck', 0.5, 0.5, 15, -15, 30, -30)",
+                "q.look('neck2', 0.5, 0.5, 10, -10, 25, -25)",
+                "q.look('neck3', 0.45, 0.45, 10, -10, 20, -20)",
+                "q.look('neck4', 0.35, 0.35, 5, -5, 15, -15)",
+                "q.look('head_ai', 0.4, 0.25, 5, -5, 10, -10)",
+                "q.bedrock('rayquaza', 'battle_idle')"
+            ],
+            "quirks": [
+                "q.bedrock_quirk('rayquaza', 'blink')"
+            ],
+            "namedAnimations": {
+                "cry": "q.bedrock_primary('rayquaza', 'battle_cry', q.curve('symmetrical_wide'))"
+            }
+        },
+        "battle-sleeping": {
+            "poseTypes": [
+                "SLEEP"
+            ],
+            "isBattle": true,
+            "animations": [
+                "q.bedrock('rayquaza', 'battle_sleep')"
+            ]
+        },
+        "walking": {
+            "poseTypes": [
+                "WALK",
+                "SWIM"
+            ],
+            "isBattle": false,
+            "animations": [
+                "q.look('neck', 0, 0.05, 5, -5, 5, -5)",
+                "q.look('neck2', 0.15, 0.15, 5, -5, 10, -10)",
+                "q.look('neck3', 0.25, 0.30, 15, -15, 20, -20)",
+                "q.look('neck4', 0.60, 0.35, 25, -20, 35, -35)",
+                "q.look('head_ai', 0.25, 0.90, 25, -20, 45, -45)",
+                "q.bedrock('rayquaza', 'air_fly')"
+            ],
+            "quirks": [
+                "q.bedrock_quirk('rayquaza', 'blink')"
+            ]
+        },
+        "fly": {
+            "poseTypes": [
+                "FLY"
+            ],
+            "isBattle": false,
+            "condition": "!q.is_ridden",
+            "animations": [
+                "q.look('neck', 0, 0.05, 5, -5, 5, -5)",
+                "q.look('neck2', 0.15, 0.15, 5, -5, 10, -10)",
+                "q.look('neck3', 0.25, 0.30, 15, -15, 20, -20)",
+                "q.look('neck4', 0.60, 0.35, 25, -20, 35, -35)",
+                "q.look('head_ai', 0.25, 0.90, 25, -20, 45, -45)",
+                "q.bedrock('rayquaza', 'air_fly')"
+            ],
+            "quirks": [
+                "q.bedrock_quirk('rayquaza', 'blink')"
+            ]
+        },
+        "fly_riding": {
+            "poseTypes": [
+                "FLY"
+            ],
+            "isBattle": false,
+            "condition": "q.is_ridden",
+            "animations": [
+                "q.look('neck', 0, 0.05, 5, -5, 5, -5)",
+                "q.look('neck2', 0.15, 0.15, 5, -5, 10, -10)",
+                "q.look('neck3', 0.25, 0.30, 15, -15, 20, -20)",
+                "q.look('neck4', 0.60, 0.35, 25, -20, 35, -35)",
+                "q.look('head_ai', 0.25, 0.90, 25, -20, 45, -45)",
+                "q.bedrock('rayquaza', 'air_riding')"
+            ],
+            "quirks": [
+                "q.bedrock_quirk('rayquaza', 'blink')"
+            ]
+        }
+    }
+}

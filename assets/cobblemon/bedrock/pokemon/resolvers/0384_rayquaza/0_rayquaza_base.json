@@ -1,20 +1,34 @@
 {
-  "species": "cobblemon:rayquaza",
-  "order": 0,
-  "variations": [
-    {
-      "aspects": [],
-      "poser": "cobblemon:rayquaza",
-      "model": "cobblemon:rayquaza.geo",
-      "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza.png",
-      "layers": []
-    },
-    {
-      "aspects": ["shiny"],
-      "poser": "cobblemon:rayquaza",
-      "model": "cobblemon:rayquaza.geo",
-      "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza_shiny.png",
-      "layers": []
-    }
-  ]
+    "species": "cobblemon:rayquaza",
+    "order": 0,
+    "variations": [
+        {
+            "aspects": [],
+            "poser": "cobblemon:rayquaza",
+            "model": "cobblemon:rayquaza.geo",
+            "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza.png",
+            "layers": [
+                {
+                    "name": "emissive",
+                    "emissive": true,
+                    "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza_emissive.png",
+                    "translucent": true
+                }
+            ]
+        },
+        {
+            "aspects": [
+                "shiny"
+            ],
+            "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza_shiny.png",
+            "layers": [
+                {
+                    "name": "emissive",
+                    "emissive": true,
+                    "texture": "cobblemon:textures/pokemon/0384_rayquaza/rayquaza_shiny_emissive.png",
+                    "translucent": true
+                }
+            ]
+        }
+    ]
 }
