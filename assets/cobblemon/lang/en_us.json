@@ -905,5 +905,13 @@
     "cobblemon.ui.pokedex.info.form.glimmora-mega": "Mega",
     "cobblemon.species.glimmora-mega.desc": "Glimmora's petals—now larger and separated from its main body—rotate around it to provide defense while scattering poisonous fragments.",
     "cobblemon.move.nihillight": "Nihil Light",
-    "cobblemon.move.nihillight.desc": "The user attacks by unleashing a powerful light that defies all laws of nature, striking even Fairy types and ignoring any stat changes affecting its targets."
+    "cobblemon.move.nihillight.desc": "The user attacks by unleashing a powerful light that defies all laws of nature, striking even Fairy types and ignoring any stat changes affecting its targets.",
+    "cobblemon.ability.eelevate": "Eelevate",
+    "cobblemon.ability.eelevate.desc": "The Pokémon floats, so it is immune to Ground-type moves. When it knocks out a target with a move, its highest stat goes up.",
+    "cobblemon.ability.auraguard": "Aura Guard",
+    "cobblemon.ability.auraguard.desc": "The Pokémon's aura halves the damage it takes from moves that make direct contact.",
+    "cobblemon.ability.specialorder": "Special Order",
+    "cobblemon.ability.specialorder.desc": "When the Pokémon enters a battle, its Sp. Atk stat goes up.",
+    "cobblemon.ability.firemane": "Fire Mane",
+    "cobblemon.ability.firemane.desc": "Powers up the Pokémon's Fire-type moves by 50%."
 }
