@@ -65,6 +65,13 @@
         },
         {
             "type": "bitmap",
+            "file": "cobblemonrivalsgui:gui/ui/dailyresearch.png",
+            "ascent": 21,
+            "height": 81,
+            "chars": [""]
+        },
+        {
+            "type": "bitmap",
             "file": "cobblemonrivalsgui:gui/ui/realms.png",
             "ascent": 33,
             "height": 152,
