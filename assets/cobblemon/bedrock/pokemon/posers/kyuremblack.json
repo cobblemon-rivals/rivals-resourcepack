@@ -39,19 +39,7 @@
            "isVisible": false
          },
          {
-           "part": "bicep_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "forearm_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "forearm_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -63,19 +51,7 @@
            "isVisible": false
          },
          {
-           "part": "hand_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -87,19 +63,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on2",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash3",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on3",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -124,12 +88,6 @@
          },
          {
            "part": "bumble_flash4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on4",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -149,19 +107,7 @@
            "isVisible": false
          },
          {
-           "part": "bicep_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "forearm_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "forearm_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -173,19 +119,7 @@
            "isVisible": false
          },
          {
-           "part": "hand_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -197,19 +131,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on2",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash3",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on3",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -234,12 +156,6 @@
          },
          {
            "part": "bumble_flash4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on4",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -259,19 +175,7 @@
            "isVisible": false
          },
          {
-           "part": "bicep_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "forearm_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "forearm_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -283,19 +187,7 @@
            "isVisible": false
          },
          {
-           "part": "hand_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -307,19 +199,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on2",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash3",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on3",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -344,12 +224,6 @@
          },
          {
            "part": "bumble_flash4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on4",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -369,19 +243,7 @@
            "isVisible": false
          },
          {
-           "part": "bicep_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "forearm_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "forearm_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -393,19 +255,7 @@
            "isVisible": false
          },
          {
-           "part": "hand_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -417,19 +267,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on2",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash3",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on3",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -454,12 +292,6 @@
          },
          {
            "part": "bumble_flash4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on4",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -479,19 +311,7 @@
            "isVisible": false
          },
          {
-           "part": "bicep_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "forearm_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "forearm_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -503,19 +323,7 @@
            "isVisible": false
          },
          {
-           "part": "hand_on",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -527,19 +335,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on2",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash3",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on3",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
@@ -569,19 +365,7 @@
            "isVisible": false
          },
          {
-           "part": "bumble_on4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bumble_flash4",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bumble_on4",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
            "isVisible": false
