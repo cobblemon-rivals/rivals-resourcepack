@@ -2521,12 +2521,6 @@
 				"hand_on": {
 					"scale": 0
 				},
-				"wires_left": {
-					"scale": 0
-				},
-				"wires_right": {
-					"scale": 0
-				},
 				"bodymain": {
 					"position": [0, "0+math.sin(q.anim_time*90*1-45)*1.5 ", 0]
 				},
@@ -3021,12 +3015,6 @@
 					"scale": 0
 				},
 				"hand_on": {
-					"scale": 0
-				},
-				"wires_left": {
-					"scale": 0
-				},
-				"wires_right": {
 					"scale": 0
 				},
 				"bodymain": {
@@ -15409,12 +15397,6 @@
 							"post": [0, 0, 0]
 						}
 					}
-				},
-				"wires_left": {
-					"scale": 0
-				},
-				"wires_right": {
-					"scale": 0
 				},
 				"bodymain": {
 					"position": {

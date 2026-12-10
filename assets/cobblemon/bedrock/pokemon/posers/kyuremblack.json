@@ -33,30 +33,6 @@
       ],
 "transformedParts": [
          {
-           "part": "topwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "topwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bicep_flash",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
@@ -166,30 +142,6 @@
         "q.bedrock('kyuremblack', 'ground_walk')"
       ],
 "transformedParts": [
-         {
-           "part": "topwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "topwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
          {
            "part": "bicep_flash",
            "position": [0, 0, 0],
@@ -301,30 +253,6 @@
       ],
 "transformedParts": [
          {
-           "part": "topwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "topwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bicep_flash",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
@@ -435,30 +363,6 @@
       ],
 "transformedParts": [
          {
-           "part": "topwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "topwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
            "part": "bicep_flash",
            "position": [0, 0, 0],
            "rotation": [0, 0, 0],
@@ -568,30 +472,6 @@
         "q.bedrock('kyuremblack', 'ground_walk')"
       ],
 "transformedParts": [
-         {
-           "part": "topwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "topwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_right",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
-         {
-           "part": "bottomwire_left",
-           "position": [0, 0, 0],
-           "rotation": [0, 0, 0],
-           "isVisible": false
-         },
          {
            "part": "bicep_flash",
            "position": [0, 0, 0],
