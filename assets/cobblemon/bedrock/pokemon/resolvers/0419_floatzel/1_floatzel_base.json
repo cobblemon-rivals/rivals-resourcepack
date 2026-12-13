@@ -10,7 +10,7 @@
       "layers": []
     },
     {
-      "aspects": [ "shiny"],
+      "aspects": ["summercrate", "shiny"],
       "texture": "cobblemon:textures/pokemon/summercrate/floatzel_summer_male_shiny.png",
       "layers": [
       ]

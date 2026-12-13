@@ -10,7 +10,7 @@
       "layers": []
     },
     {
-      "aspects": [ "shiny"],
+      "aspects": ["summercrate", "shiny"],
       "texture": "cobblemon:textures/pokemon/summercrate/omanyte_summer_shiny.png",
       "layers": [
       ]
