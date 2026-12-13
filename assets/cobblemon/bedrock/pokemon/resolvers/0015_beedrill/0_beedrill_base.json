@@ -31,7 +31,7 @@
     {
       "aspects": ["mega"],
       "model": "cobblemon:beedrillmega.geo",
-      "texture": "cobblemon:textures/pokemon/0015_beedrill/megabeedrill.png",
+      "texture": "cobblemon:textures/pokemon/0015_beedrill/beedrillmega.png",
       "layers": [
         {
           "name": "emissive",
@@ -44,7 +44,7 @@
     {
       "aspects": ["mega", "shiny"],
       "model": "cobblemon:beedrillmega.geo",
-      "texture": "cobblemon:textures/pokemon/0015_beedrill/megabeedrill_shiny.png",
+      "texture": "cobblemon:textures/pokemon/0015_beedrill/beedrillmega_shiny.png",
       "layers": [
         {
           "name": "emissive",
