@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:dugtrio",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "alpha_eyes",
+        "summercrate"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "shiny",
+        "summercrate"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

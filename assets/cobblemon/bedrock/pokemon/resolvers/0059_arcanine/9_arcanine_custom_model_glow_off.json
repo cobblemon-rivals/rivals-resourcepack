@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:arcanine",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "alpha_eyes",
+        "hisuian"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "hisuian",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

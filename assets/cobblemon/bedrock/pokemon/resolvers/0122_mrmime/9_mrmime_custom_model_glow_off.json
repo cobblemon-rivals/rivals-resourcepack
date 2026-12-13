@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:mrmime",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "alpha_eyes",
+        "galarian"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "galarian",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

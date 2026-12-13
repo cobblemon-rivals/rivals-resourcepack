@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:farigiraf",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "alpha_eyes",
+        "flytrap"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "flytrap",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

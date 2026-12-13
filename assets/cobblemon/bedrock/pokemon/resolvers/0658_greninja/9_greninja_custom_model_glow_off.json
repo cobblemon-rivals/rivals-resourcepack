@@ -1,0 +1,78 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "mega"
+      ],
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "mega"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "mega",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "emissive",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "species": "cobblemon:lurantis",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [],
+      "layers": [
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        },
+        {
+          "name": "transparency",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}
