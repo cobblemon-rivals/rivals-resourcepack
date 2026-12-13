@@ -1,0 +1,24 @@
+{
+  "species": "cobblemon:audino",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "mega"
+      ],
+      "model": "cobblemon:audino_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0531_audino/megaaudino.png",
+      "layers": [],
+      "poser": "cobblemon:audino_mega"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny"
+      ],
+      "model": "cobblemon:audino_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0531_audino/megaaudino_shiny.png",
+      "poser": "cobblemon:audino_mega"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "species": "cobblemon:medicham",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "mega"
+      ],
+      "model": "cobblemon:mega_medicham.geo",
+      "texture": "cobblemon:textures/pokemon/0308_medicham/megamedicham.png",
+      "layers": [],
+      "poser": "cobblemon:medicham_mega"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny"
+      ],
+      "model": "cobblemon:mega_medicham.geo",
+      "texture": "cobblemon:textures/pokemon/0308_medicham/megamedicham_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:medicham_mega"
+    },
+    {
+      "aspects": [
+        "mega",
+        "female"
+      ],
+      "model": "cobblemon:mega_medicham.geo",
+      "texture": "cobblemon:textures/pokemon/0308_medicham/megamedicham.png",
+      "layers": [],
+      "poser": "cobblemon:medicham_mega"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "female"
+      ],
+      "model": "cobblemon:mega_medicham.geo",
+      "texture": "cobblemon:textures/pokemon/0308_medicham/megamedicham_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:medicham_mega"
+    }
+  ]
+}
