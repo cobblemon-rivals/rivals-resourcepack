@@ -26,6 +26,18 @@
           "enabled": false
         }
       ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "christmas2025"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
     }
   ]
 }

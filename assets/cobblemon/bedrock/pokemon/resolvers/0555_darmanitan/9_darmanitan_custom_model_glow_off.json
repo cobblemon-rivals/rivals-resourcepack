@@ -17,7 +17,7 @@
     {
       "aspects": [
         "alpha_eyes",
-        "zen_mode"
+        "zen-mode"
       ],
       "layers": [
         {
@@ -43,7 +43,7 @@
       "aspects": [
         "alpha_eyes",
         "galarian",
-        "zen_mode"
+        "zen-mode"
       ],
       "layers": [
         {
@@ -56,7 +56,7 @@
       "aspects": [
         "alpha_eyes",
         "shiny",
-        "zen_mode"
+        "zen-mode"
       ],
       "layers": [
         {
@@ -70,7 +70,7 @@
         "alpha_eyes",
         "galarian",
         "shiny",
-        "zen_mode"
+        "zen-mode"
       ],
       "layers": [
         {

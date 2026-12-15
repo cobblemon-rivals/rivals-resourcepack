@@ -25,6 +25,18 @@
           "enabled": false
         }
       ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "alolan"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
     }
   ]
 }

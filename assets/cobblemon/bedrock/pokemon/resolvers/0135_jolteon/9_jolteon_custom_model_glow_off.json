@@ -13,6 +13,18 @@
           "enabled": false
         }
       ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "skin_anniversary2026"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
     }
   ]
 }
