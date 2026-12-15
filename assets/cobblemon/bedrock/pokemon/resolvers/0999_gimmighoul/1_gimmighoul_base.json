@@ -11,6 +11,10 @@
       "texture": "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_roaming_shiny.png"
     },
     {
+      "aspects": ["minecraft", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_minecraft_shiny.png"
+    },
+    {
       "aspects": ["summercrate"],
       "texture": "cobblemon:textures/pokemon/summercrate/gimmighoul_summer.png",
       "poser": "cobblemon:gimmighoul",
