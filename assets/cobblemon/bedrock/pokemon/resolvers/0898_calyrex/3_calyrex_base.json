@@ -9,14 +9,14 @@
       "texture": "cobblemon:textures/pokemon/shadowlegend/calyrex.png"
     },
     {
-      "aspects": ["shadowlegend", "ice"],
+      "aspects": ["shadowlegend", "ice-rider"],
       "poser": "cobblemon:calyrex_ice_rider",
       "model": "cobblemon:calyrex_ice_rider.geo",
       "texture": "cobblemon:textures/pokemon/shadowlegend/calyrex_ice_rider.png",
       "layers": []
     },
     {
-      "aspects": ["shadowlegend", "shadow"],
+      "aspects": ["shadowlegend", "shadow-rider"],
       "poser": "cobblemon:calyrex_shadow_rider",
       "model": "cobblemon:calyrex_shadow_rider.geo",
       "texture": "cobblemon:textures/pokemon/shadowlegend/calyrex_shadow_rider_shiny.png"

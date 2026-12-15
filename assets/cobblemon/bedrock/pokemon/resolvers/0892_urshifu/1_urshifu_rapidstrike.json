@@ -3,7 +3,7 @@
   "order": 1,
   "variations": [
     {
-      "aspects": ["rapid-strike"],
+      "aspects": ["rapid_strike-style"],
       "poser": "cobblemon:urshifu_rapidstrike",
       "model": "cobblemon:urshifu.geo",
       "texture": "cobblemon:textures/pokemon/0892_urshifu/urshifu.png",
@@ -11,7 +11,7 @@
     },
     {
       "aspects": [
-        "rapid-strike",
+        "rapid_strike-style",
         "shiny"
       ],
       "texture": "cobblemon:textures/pokemon/0892_urshifu/urshifu_shiny.png"

@@ -23,7 +23,7 @@
     },
     {
       "aspects": [
-        "origin"
+        "original-color"
       ],
       "texture": "cobblemon:textures/pokemon/0801_magearna/magearna_origin.png"
     }

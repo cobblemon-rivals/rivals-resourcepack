@@ -3,7 +3,7 @@
 	"order": 1,
 	"variations": [
 		{
-			"aspects": ["galarian", "zen_mode"],
+			"aspects": ["galarian", "zen-mode"],
 			"poser": "cobblemon:darmanitan_zen",
 			"model": "cobblemon:darmanitan_galar_zen.geo",
 			"texture": "cobblemon:textures/pokemon/0555_darmanitan/darmanitan_galar_zen.png",
@@ -17,7 +17,7 @@
 		},
 		{
 			"aspects": [ 
-				"galarian", "zen_mode", "shiny" ],
+				"galarian", "zen-mode", "shiny" ],
 			"texture": "cobblemon:textures/pokemon/0555_darmanitan/darmanitan_galar_zen_shiny.png",
 			"layers": [
 				{

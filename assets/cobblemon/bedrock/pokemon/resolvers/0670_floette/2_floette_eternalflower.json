@@ -3,14 +3,14 @@
   "order": 2,
   "variations": [
     {
-      "aspects": ["eternalflower"],
+      "aspects": ["flower-eternal"],
       "poser": "cobblemon:floette_eternalflower",
       "model": "cobblemon:floette_eternalflower.geo",
       "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal.png",
       "layers": []
     },
     {
-      "aspects": ["shiny", "eternalflower"],
+      "aspects": ["shiny", "flower-eternal"],
       "texture": "cobblemon:textures/pokemon/0670_floette/floette_eternal_shiny.png",
       "layers": []
     }

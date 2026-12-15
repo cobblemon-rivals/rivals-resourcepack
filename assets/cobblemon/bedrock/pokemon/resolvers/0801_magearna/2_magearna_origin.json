@@ -3,7 +3,7 @@
   "order": 2,
   "variations": [
     {
-      "aspects": ["origin"],
+      "aspects": ["original-color"],
       "poser": "cobblemon:magearna",
       "model": "cobblemon:magearna.geo",
       "texture": "cobblemon:textures/pokemon/0801_magearna/magearna_origin.png",
